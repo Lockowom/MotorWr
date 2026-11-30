@@ -2,14 +2,14 @@
   "schema": 1,
   "patch": "7.3g",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-30",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
       "champion": "Ahri",
       "role": "mid",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-30",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -21,7 +21,7 @@
         "Lich Bane",
         "Rabadon's Deathcap",
         "Infinity Orb",
-        "Banshee's Veil"
+        "Void Staff"
       ],
       "runes": [
         "Electrocute",
@@ -41,7 +41,7 @@
       "champion": "Akali",
       "role": "baron",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-30",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -49,10 +49,10 @@
       },
       "finalItems": [
         "Boots of Mana",
-        "Stormsurge",
         "Infinity Orb",
         "Rabadon's Deathcap",
         "Void Staff",
+        "Banshee's Veil",
         "Zhonya's Hourglass"
       ],
       "runes": [
@@ -137,7 +137,7 @@
       "champion": "Brand",
       "role": "mid",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-30",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -149,7 +149,7 @@
         "Liandry's Torment",
         "Rabadon's Deathcap",
         "Void Staff",
-        "Zhonya's Hourglass"
+        "Malignance"
       ],
       "runes": [
         "Electrocute",
@@ -169,7 +169,7 @@
       "champion": "Brand",
       "role": "support",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-30",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -181,13 +181,13 @@
         "Liandry's Torment",
         "Rylai's Crystal Scepter",
         "Blackfire Torch",
-        "Zhonya's Hourglass"
+        "Banshee's Veil"
       ],
       "runes": [
         "Arcane Comet",
         "Cheap Shot",
         "Tyrant",
-        "Zombie Ward",
+        "Eyeball Collector",
         "Bone Plating"
       ],
       "spells": [
