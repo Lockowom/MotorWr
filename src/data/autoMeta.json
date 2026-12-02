@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3g",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -201,7 +201,7 @@
       "champion": "Camille",
       "role": "baron",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-02",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -211,9 +211,9 @@
         "Plated Steelcaps",
         "Trinity Force",
         "Hullbreaker",
-        "Eclipse",
+        "Sterak's Gage",
         "Death's Dance",
-        "Spear of Shojin"
+        "Eclipse"
       ],
       "runes": [
         "Grasp of the Undying",
@@ -233,7 +233,7 @@
       "champion": "Camille",
       "role": "jungle",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-02",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -244,15 +244,15 @@
         "Gluttonous Greaves",
         "Eclipse",
         "Death's Dance",
-        "Amaranth's Twinguard",
-        "Guardian Angel"
+        "Hullbreaker",
+        "Amaranth's Twinguard"
       ],
       "runes": [
         "Conqueror",
         "Battle Zeal",
         "Cut Down",
         "Legend: Alacrity",
-        "Absolute Focus"
+        "Transcendence"
       ],
       "spells": [
         "Flash",
@@ -297,7 +297,7 @@
       "champion": "Darius",
       "role": "jungle",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-02",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -309,14 +309,14 @@
         "Sterak's Gage",
         "Death's Dance",
         "Amaranth's Twinguard",
-        "Force of Nature"
+        "Guardian Angel"
       ],
       "runes": [
         "Phase Rush",
-        "Triumph",
-        "Last Stand",
-        "Legend: Alacrity",
-        "Nimbus Cloak"
+        "Hextech Flashtraption",
+        "Celerity",
+        "Nimbus Cloak",
+        "Legend: Alacrity"
       ],
       "spells": [
         "Flash",
@@ -329,7 +329,7 @@
       "champion": "Diana",
       "role": "jungle",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-02",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -341,12 +341,12 @@
         "Infinity Orb",
         "Rabadon's Deathcap",
         "Void Staff",
-        "Zhonya's Hourglass"
+        "Banshee's Veil"
       ],
       "runes": [
         "Fleet Footwork",
         "Sudden Impact",
-        "Hubris",
+        "Chain Assault",
         "Eyeball Collector",
         "Absolute Focus"
       ],
@@ -361,7 +361,7 @@
       "champion": "Diana",
       "role": "mid",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-02",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -373,7 +373,7 @@
         "Infinity Orb",
         "Rabadon's Deathcap",
         "Void Staff",
-        "Zhonya's Hourglass"
+        "Banshee's Veil"
       ],
       "runes": [
         "Fleet Footwork",
@@ -393,7 +393,7 @@
       "champion": "Ezreal",
       "role": "dragon",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-02",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -404,7 +404,7 @@
         "Gluttonous Greaves",
         "Trinity Force",
         "Serylda's Grudge",
-        "Spear of Shojin",
+        "Blade of the Ruined King",
         "Guardian Angel"
       ],
       "runes": [
@@ -412,7 +412,7 @@
         "Brutal",
         "Cut Down",
         "Legend: Bloodline",
-        "Absolute Focus"
+        "Bone Plating"
       ],
       "spells": [
         "Flash",
