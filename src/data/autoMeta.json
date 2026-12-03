@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3g",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -425,7 +425,7 @@
       "champion": "Garen",
       "role": "baron",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-03",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -434,17 +434,17 @@
       "finalItems": [
         "Plated Steelcaps",
         "Black Cleaver",
+        "Hullbreaker",
         "Dead Man's Plate",
-        "Spear of Shojin",
         "Force of Nature",
-        "Thornmail"
+        "Sterak's Gage"
       ],
       "runes": [
-        "Grasp of the Undying",
-        "Unshakeable",
+        "Conqueror",
+        "Demolish",
         "Second Wind",
         "Perseverance",
-        "Nimbus Cloak"
+        "Celerity"
       ],
       "spells": [
         "Flash",
