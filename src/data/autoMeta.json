@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3g",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -457,7 +457,7 @@
       "champion": "Gwen",
       "role": "baron",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-05",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -466,9 +466,9 @@
       "finalItems": [
         "Plated Steelcaps",
         "Dusk and Dawn",
-        "Nashor's Tooth",
+        "Riftmaker",
         "Rabadon's Deathcap",
-        "Infinity Orb",
+        "Void Staff",
         "Zhonya's Hourglass"
       ],
       "runes": [
@@ -489,7 +489,7 @@
       "champion": "Gwen",
       "role": "jungle",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-05",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -500,15 +500,15 @@
         "Gluttonous Greaves",
         "Dusk and Dawn",
         "Rabadon's Deathcap",
-        "Infinity Orb",
-        "Void Staff"
+        "Void Staff",
+        "Zhonya's Hourglass"
       ],
       "runes": [
         "Conqueror",
-        "Axiom Arcanist",
-        "Absolute Focus",
-        "Nimbus Cloak",
-        "Legend: Bloodline"
+        "Battle Zeal",
+        "Cut Down",
+        "Legend: Bloodline",
+        "Nimbus Cloak"
       ],
       "spells": [
         "Flash",
