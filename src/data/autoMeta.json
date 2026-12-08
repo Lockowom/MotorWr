@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3g",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -873,7 +873,7 @@
       "champion": "Orianna",
       "role": "mid",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-08",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -892,7 +892,7 @@
         "Manaflow Band",
         "Transcendence",
         "Nimbus Cloak",
-        "Bone Plating"
+        "Legend: Haste"
       ],
       "spells": [
         "Flash",
@@ -937,7 +937,7 @@
       "champion": "Riven",
       "role": "jungle",
       "patch": "7.3g",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-08",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -955,7 +955,7 @@
         "Conqueror",
         "Battle Zeal",
         "Cut Down",
-        "Legend: Haste",
+        "Legend: Alacrity",
         "Transcendence"
       ],
       "spells": [
