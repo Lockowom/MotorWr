@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3h",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -1129,7 +1129,7 @@
       "champion": "Yasuo",
       "role": "baron",
       "patch": "7.3h",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-11",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -1138,9 +1138,9 @@
       "finalItems": [
         "Berserker's Greaves",
         "Blade of the Ruined King",
-        "Immortal Shieldbow",
+        "Essence Reaver",
         "Lord Dominik's Regard",
-        "Infinity Edge",
+        "Bloodthirster",
         "Guardian Angel"
       ],
       "runes": [
@@ -1161,7 +1161,7 @@
       "champion": "Yasuo",
       "role": "mid",
       "patch": "7.3h",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-11",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -1170,9 +1170,9 @@
       "finalItems": [
         "Berserker's Greaves",
         "Blade of the Ruined King",
-        "Immortal Shieldbow",
+        "Essence Reaver",
         "Lord Dominik's Regard",
-        "Infinity Edge",
+        "Bloodthirster",
         "Guardian Angel"
       ],
       "runes": [
@@ -1193,7 +1193,7 @@
       "champion": "Yone",
       "role": "baron",
       "patch": "7.3h",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-11",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -1204,15 +1204,15 @@
         "Blade of the Ruined King",
         "Essence Reaver",
         "Lord Dominik's Regard",
-        "Infinity Edge",
+        "Death's Dance",
         "Guardian Angel"
       ],
       "runes": [
         "Grasp of the Undying",
-        "Brutal",
-        "Last Stand",
-        "Legend: Alacrity",
-        "Second Wind"
+        "Courage of the Colossus",
+        "Second Wind",
+        "Perseverance",
+        "Legend: Alacrity"
       ],
       "spells": [
         "Flash",
@@ -1225,7 +1225,7 @@
       "champion": "Yone",
       "role": "jungle",
       "patch": "7.3h",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-11",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -1234,9 +1234,9 @@
       "finalItems": [
         "Berserker's Greaves",
         "Blade of the Ruined King",
-        "Immortal Shieldbow",
-        "Infinity Edge",
+        "Essence Reaver",
         "Lord Dominik's Regard",
+        "Infinity Edge",
         "Guardian Angel"
       ],
       "runes": [
@@ -1257,7 +1257,7 @@
       "champion": "Yone",
       "role": "mid",
       "patch": "7.3h",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-11",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -1266,9 +1266,9 @@
       "finalItems": [
         "Berserker's Greaves",
         "Blade of the Ruined King",
-        "Immortal Shieldbow",
+        "Essence Reaver",
         "Lord Dominik's Regard",
-        "Infinity Edge",
+        "Navori Quickblades",
         "Guardian Angel"
       ],
       "runes": [
