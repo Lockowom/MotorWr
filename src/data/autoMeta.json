@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3i",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-29",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -169,7 +169,7 @@
       "champion": "Brand",
       "role": "support",
       "patch": "7.3i",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-29",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -187,12 +187,12 @@
         "Arcane Comet",
         "Cheap Shot",
         "Tyrant",
-        "Eyeball Collector",
+        "Zombie Ward",
         "Bone Plating"
       ],
       "spells": [
         "Flash",
-        "Heal"
+        "Ignite"
       ],
       "skillPriority": [],
       "skillPriorityStatus": "pending_review"
