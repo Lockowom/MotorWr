@@ -2,7 +2,7 @@
   "schema": 1,
   "patch": "7.3i",
   "patchUrl": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "officialSource": "https://wildrift.leagueoflegends.com/en-us/news/tags/patch-notes/",
   "guides": [
     {
@@ -649,7 +649,7 @@
       "champion": "Lux",
       "role": "mid",
       "patch": "7.3i",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2027-01-01",
       "source": {
         "publisher": "WildRiftFire",
         "type": "third_party_editorial",
@@ -672,7 +672,7 @@
       ],
       "spells": [
         "Flash",
-        "Ignite"
+        "Barrier"
       ],
       "skillPriority": [],
       "skillPriorityStatus": "pending_review"
